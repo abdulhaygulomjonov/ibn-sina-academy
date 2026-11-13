@@ -40,7 +40,9 @@ jobs:
           "
           rm -rf android/app/src/main/res/mipmap-anydpi-v26
       - name: Google bilan kirish (native qism)
-        run: python3 native/inject.py
+        run: |
+          unzip -o native.zip
+          python3 native/inject.py
       - run: npx cap sync android
       - name: Paket nomi
         run: grep -E "applicationId|namespace" android/app/build.gradle
