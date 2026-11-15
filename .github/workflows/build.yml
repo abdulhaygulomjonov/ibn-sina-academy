@@ -39,10 +39,6 @@ jobs:
           Image.open('icon-512.png').convert('RGBA').resize((256, 256), Image.LANCZOS).save(R + '/drawable-nodpi/ic_notif_large.png')
           "
           rm -rf android/app/src/main/res/mipmap-anydpi-v26
-      - name: Google bilan kirish (native qism)
-        run: |
-          unzip -o native.zip
-          python3 native/inject.py
       - run: npx cap sync android
       - name: Paket nomi
         run: grep -E "applicationId|namespace" android/app/build.gradle
