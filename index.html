@@ -679,31 +679,6 @@ input[type=range]{width:100%;height:30px;padding:0;border:0;background:none;acce
 </style>
 <div class="pgv" id="pgv" hidden><div class="ph"><button class="ib" onclick="closePg()" aria-label="Orqaga"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button><h2 id="pgT"></h2></div><div class="pb" id="pgB"></div></div>
 <section class="view" id="vs">
-<div class="grp gcard" id="gCard" hidden>
-  <div class="gct">Tizimga kirish</div>
-  <p class="gcp">Ma’lumotlarni saqlash va tiklash uchun Google akkaunt bilan kiring</p>
-  <button type="button" class="gcb" id="gCardB" onclick="gSignIn()">Google bilan kirish</button>
- </div>
- <div class="grp gprof" id="gTopGrp" hidden>
-  <button type="button" class="gpb" id="gTop" onclick="openPg('pgDt','Mening sahifam')">
-   <span class="gpt"><b id="gpN"></b><small id="gpE"></small></span>
-   <svg class="ch" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
-  </button>
- </div>
- <style>
- .gcard{text-align:center;padding:22px 18px 20px}
- .gcard[hidden],.gprof[hidden]{display:none!important}
- .gcard .gct{font-size:24px;font-weight:700;color:var(--tx);margin-bottom:8px}
- .gcard .gcp{margin:0 4px 18px;font-size:16px;line-height:1.4;color:var(--mu)}
- .gcard .gcb{display:block;width:100%;min-height:58px;border:0;border-radius:16px;background:#3eb490;color:#fff;font-size:18px;font-weight:700}
- .gcard .gcb:active{opacity:.85}
- .gprof{padding:6px 16px}
- .gprof .gpb{display:flex;align-items:center;gap:12px;width:100%;min-height:76px;border:0;background:none;color:var(--tx);text-align:left;padding:8px 0}
- .gprof .gpt{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
- .gprof .gpt b{font-size:22px;font-weight:800;overflow-wrap:anywhere}
- .gprof .gpt small{font-size:15px;font-weight:400;color:var(--mu);overflow-wrap:anywhere}
- .gprof .ch{width:22px;height:22px;fill:none;stroke:var(--mu);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
- </style>
  <div class="grp">
   <div class="gt">Afzalliklar</div>
   <button class="sr" onclick="cycleTheme()">
@@ -725,35 +700,7 @@ input[type=range]{width:100%;height:30px;padding:0;border:0;background:none;acce
  <div id="pgHold" hidden>
   
   
-  <div id="pgDt">
-   <div class="gpc">
-    <small class="gpl">Ism familiya</small><div class="gpnw"><input type="text" id="gpNi" class="gpni" maxlength="60" placeholder="Ism familiyangizni yozing" autocomplete="off" oninput="gNameSet(this.value)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4zM14 6l4 4"/></svg></div><small class="gpl">Email</small><span id="gpE2"></span>
-    <button type="button" class="gpg" onclick="gChange()">Akkauntni o’zgartirish</button>
-   </div>
-   <style>
-   #pgDt .gpc{background:var(--card);border:1px solid var(--bd);border-radius:26px;padding:20px 18px 18px;margin-bottom:14px;display:flex;flex-direction:column;gap:6px}
-   #pgDt .gpc b{font-size:24px;font-weight:800;color:var(--tx);overflow-wrap:anywhere}
-   #pgDt .gpni{width:100%;box-sizing:border-box;font-size:20px;font-weight:800;color:var(--tx);background:none;border:0;border-bottom:1px dashed var(--bd);border-radius:0;padding:4px 0;margin:0;outline:none}
-   #pgDt .gpni:focus{border-bottom-color:#3eb490}
-   #pgDt .gpl{font-size:13px;color:var(--mu);font-weight:600}
-   #pgDt .gpnw{display:flex;align-items:center;gap:8px;margin-bottom:10px}
-   #pgDt .gpnw svg{width:22px;height:22px;flex:none;fill:none;stroke:var(--mu);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-   #pgDt .gpni{flex:1;min-width:0;border-bottom:1px solid var(--bd)}
-   #pgDt .gpc span{font-size:17px;color:var(--mu);overflow-wrap:anywhere;margin-bottom:12px}
-   #pgDt .gpg{display:block;width:100%;min-height:58px;border:0;border-radius:16px;background:#3eb490;color:#fff;font-size:18px;font-weight:700}
-   #pgDt .gpg:active{opacity:.85}
-   .gdel{text-align:center}
-   .gdel .gdi{width:96px;height:96px;border-radius:50%;background:#ff3b4e;display:grid;place-items:center;margin:6px auto 18px}
-   .gdel .gdi svg{width:46px;height:46px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-   .gdel h2{margin:0 0 8px}
-   .gdel p{margin:0 8px 22px;color:var(--mu);font-size:17px;line-height:1.4}
-   .gdel .gdb{display:flex;gap:12px}
-   .gdel .gdb button{flex:1;min-height:56px;border:0;border-radius:28px;font-size:18px;font-weight:600}
-   .gdel .gdb .c{background:#eba24f;color:#fff}
-   .gdel .gdb .o{background:#f0f0f0;color:#333}
-   </style>
-  </div>
-
+  
   <div class="panel" id="ntBox"></div>
  </div>
 
@@ -891,25 +838,6 @@ body.alonly #sg5{display:none}
 
 
 
-<style id="gGateCss">
-#gGate{position:fixed;inset:0;z-index:99991;background:var(--bg,#fff);color:var(--tx,#000);overflow-y:auto;padding:24px;padding-top:calc(24px + env(safe-area-inset-top,0px));padding-bottom:calc(24px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;justify-content:center}
-#gGate[hidden]{display:none!important}
-#gGate .ggc{width:100%;max-width:440px;margin:0 auto;background:var(--card,#fff);border-radius:26px;padding:34px 24px 28px;box-shadow:0 6px 24px rgba(120,80,40,.10)}
-#gGate h1{margin:0;font-size:34px;line-height:1.15;font-weight:800;color:var(--tx)}
-#gGate .ggs{margin:14px 0 0;font-size:24px;font-weight:300;color:var(--mu)}
-#gGate .ggd{margin:22px 0 0;font-size:15px;line-height:1.45;color:var(--mu)}
-#gGate .pgn{color:#c2412f;margin:14px 0 0;min-height:20px;font-size:14px}
-#gGate #ggGo{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:60px;margin-top:10px;border:0;border-radius:16px;background:#f7a948;color:#fff;font-size:18px;font-weight:700}
-#gGate #ggGo i{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#fff;flex:none}
-#gGate #ggGo:disabled{opacity:.5}
-</style>
-<div id="gGate" hidden><div class="ggc">
- <h1>Xush kelibsiz!</h1>
- <p class="ggs">Tizimga kirish</p>
- <p class="ggd">Google akkauntingiz orqali tasdiqlanasiz. Ma’lumotlaringiz shu akkauntda saqlanadi va yangi telefonda tiklab olinadi.</p>
- <p class="pgn" id="ggN"></p>
- <button id="ggGo" onclick="ggGo()"><i><svg viewBox="0 0 48 48" width="22" height="22"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.5 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.5 5.8c4.4-4.1 7.1-10.1 7.1-17.5z"/><path fill="#FBBC05" d="M10.5 28.7a14.5 14.5 0 0 1 0-9.4l-7.9-6.1a24 24 0 0 0 0 21.6l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.5-5.8c-2.1 1.4-4.8 2.3-8.4 2.3-6.3 0-11.6-4.2-13.5-9.9l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></svg></i><span id="ggGoT">Google bilan kirish</span></button>
-</div></div>
 
 
 
@@ -1008,12 +936,11 @@ input[type=time],input[type=text],input[type=date],input[type=datetime-local],in
 
 <script>
 window.alert=function(m){var t=document.getElementById('pvt');if(!t){t=document.createElement('div');t.id='pvt';t.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:90px;background:var(--tx);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:15px;z-index:99;max-width:calc(100% - 32px)';document.body.appendChild(t);}t.textContent=m;t.hidden=false;clearTimeout(t.h);t.h=setTimeout(function(){t.hidden=true;},3000);};
-/* ===== SAQLASH: yagona zaxira joyi — Google akkaunt (Drive). localStorage faqat tezkor ishchi nusxa ===== */
+/* ===== SAQLASH: ma’lumot faqat shu qurilmada (localStorage) ===== */
 function lsSnap(){var o={},i,k,v;try{for(i=0;i<localStorage.length;i++){k=localStorage.key(i);v=localStorage.getItem(k);if(v!=null&&v.length<=400000)o[k]=v;}}catch(e){}return o;}
 var vWarnAt=0;
 function vWarn(m){var n=Date.now();if(n-vWarnAt<8000)return;vWarnAt=n;try{alert(m);}catch(e){}}
-window.vaultFlush=function(){try{if(window.saveNow)saveNow();}catch(e){}try{if(window.gFlush)gFlush();}catch(e){}};
-/* har qanday ma'lumot o'zgarishi Google'ga yuborilishi uchun belgilanadi (faqat ko'rinish/vaqtinchalik kalitlar hisobga olinmaydi) */
+window.vaultFlush=function(){try{if(window.saveNow)saveNow();}catch(e){}};
 (function(){var si=Storage.prototype.setItem,ri=Storage.prototype.removeItem,UI=/^(tracker-(vt|sv|nav|app|tr|ring|snz|vlock)|tb-(sort|asc)|tracker-f40[gpc]|perm-intro|perm-gate|pg-step|sanalar-gz|tracker-(auth|noauth|bio|lkfail|lastbackup|v1))$/;
 function ch(k){try{k=String(k);if(window.__noSave||window.__gQuiet||/^g-/.test(k)||UI.test(k))return;if(typeof S==='object'&&S&&typeof save==='function')save();}catch(e){}}
 Storage.prototype.setItem=function(k,v){si.call(this,k,v);if(this===localStorage)ch(k);};
@@ -1028,7 +955,7 @@ function saveNow(){clearTimeout(_svT);_svT=0;if(!_svD||window.__noSave)return;_s
  try{js=JSON.stringify(S);}catch(e){_svD=true;_svT=setTimeout(saveNow,3000);vWarn('Saqlashda xato: '+e.message);return;}
  var lsOk=true;try{localStorage.setItem(KEY,js);}catch(e){lsOk=false;}
  if(!lsOk){_svD=true;_svT=setTimeout(saveNow,3000);vWarn('Diqqat: ma’lumot saqlanmadi! Telefon xotirasini tekshiring');}}
-function save(){S.u=Date.now();_svD=true;if(!_svT)_svT=setTimeout(saveNow,250);if(window.gAuto)gAuto();}
+function save(){S.u=Date.now();_svD=true;if(!_svT)_svT=setTimeout(saveNow,250);}
 window.saveNow=saveNow;
 document.addEventListener('visibilitychange',function(){if(document.hidden)vaultFlush();});
 window.addEventListener('pagehide',vaultFlush);window.addEventListener('beforeunload',vaultFlush);
@@ -1053,7 +980,7 @@ function days(k){var n=new Date();n.setHours(0,0,0,0);return Math.round((pk(k)-n
 var V=todayKey();
 
 /* afzalliklar va bo'limlar */
-var PREFK='tracker-prefs', P={theme:'auto',sound:true,vibe:true,gsync:true,dk:'19:00',lt:'06:00',lang:'uz'};
+var PREFK='tracker-prefs', P={theme:'auto',sound:true,vibe:true,dk:'19:00',lt:'06:00',lang:'uz'};
 try{var pr=JSON.parse(lget(PREFK)||'null');if(pr){for(var pk0 in pr)P[pk0]=pr[pk0];}}catch(e){}
 function tmin(v){var m=/^(\d{1,2}):(\d{2})/.exec(v||'');return m?(+m[1])*60+(+m[2]):0;}
 function autoDark(){var n=new Date(),now=n.getHours()*60+n.getMinutes(),a=tmin(P.dk),b=tmin(P.lt);
@@ -1155,7 +1082,7 @@ function closePg(){
 }
 function unlock(){var l=$('lock');if(l)l.hidden=true;document.body.classList.add('ready');paintNav();render();try{renderSettings();}catch(e){}if(TAB==='academy'&&window.iaRender)iaRender();}
 var _stab=showTab;showTab=function(t){_stab.apply(this,arguments);if(t==='set'){try{renderSettings();}catch(e){}}};
-function renderSettings(){renderG();
+function renderSettings(){
  var th={auto:'Avto',light:'Yorug’',dark:'Qorong’i'};
  $('vTheme').textContent=P.theme==='auto'?'Avto · '+P.dk+'\u00a0–\u00a0'+P.lt:(th[P.theme]||'Avto');
  $('vLang').textContent=langName();$('thAuto').hidden=P.theme!=='auto';$('thDk').value=P.dk;$('thLt').value=P.lt;
@@ -1163,91 +1090,6 @@ function renderSettings(){renderG();
 
 
 
-/* ===== GOOGLE SINXRON (Drive appDataFolder) ===== */
-/* Veb-brauzer uchun yagona (hamma uchun umumiy) Google Web Client ID shu yerga yoziladi. Android ilovada kerak emas. */
-var GCID='', GFN='tracker-sync.json', GSC='https://www.googleapis.com/auth/drive.appdata https://www.googleapis.com/auth/userinfo.email';
-var GT=null,GTexp=0,gBusy=false,gTimer=null,gMsg='',gRec=false;
-function gcid(){return GCID;}
-function gLinked(){return !!lget('g-email');}
-function gOK(){return !!GT&&Date.now()<GTexp-60000;}
-function gErr(m){gBusy=false;gMsg=m;renderG();try{if(window.ggFail)ggFail(m);}catch(e){}alert(m);}
-function gLoad(cb){if(window.google&&google.accounts&&google.accounts.oauth2)return cb();
- var s=document.createElement('script');s.src='https://accounts.google.com/gsi/client';s.async=true;s.onload=cb;s.onerror=function(){gErr('Google xizmatiga ulanib bo’lmadi. Internetni tekshiring');};document.head.appendChild(s);}
-function gNat(){try{var a=window.AndroidAuth;return a&&a.gAuth?a:null;}catch(e){return null;}}
-var gCbs=[],gInter=false;
-window.__gTok=function(ok,tok,ex,err){var cs=gCbs;gCbs=[];
- if(ok){GT=tok;GTexp=Date.now()+(+ex||3000)*1000;cs.forEach(function(c){try{c.ok();}catch(e){}});return;}
- gBusy=false;
- if(err==='NEEDUI'){gMsg='Google bilan qayta kiring (Sozlamalar → Xotira va ma’lumotlar)';renderG();cs.forEach(function(c){try{if(c.no)c.no(new Error('Qayta kiring'));}catch(e){}});return;}
- if(gInter){gErr(err||'Google kirishi rad etildi');}else{gMsg=err||'Google ulanmadi';renderG();}
- cs.forEach(function(c){try{if(c.no)c.no(new Error(err||'Google xatosi'));}catch(e){}});};
-function gNatAuth(inter,ok,no){var a=gNat();if(!a){if(no)no(new Error('Google kirishi faqat Android ilovada ishlaydi'));return;}
- gInter=!!inter;gCbs.push({ok:ok,no:no});if(gCbs.length>1)return;try{if(inter&&a.gPick)a.gPick();else a.gAuth(!!inter);}catch(e){gCbs=[];if(no)no(e);}}
-function gToken(prompt,cb){if(gOK())return cb();
- if(gNat()){gNatAuth(prompt==='select_account'||!gLinked(),cb,null);return;}
- var cid=gcid();if(!cid){gErr('Google bilan kirish faqat Android ilovada ishlaydi');return;}
- gLoad(function(){try{
-  var c=google.accounts.oauth2.initTokenClient({client_id:cid,scope:GSC,callback:function(r){if(r.error||!r.access_token){gErr('Google kirishi rad etildi');return;}GT=r.access_token;GTexp=Date.now()+(+r.expires_in||3600)*1000;cb();},error_callback:function(){gErr('Kirish bekor qilindi yoki oyna bloklandi');}});
-  c.requestAccessToken({prompt:prompt});}catch(e){gErr('Google kirishini boshlab bo’lmadi');}});}
-async function gf(url,o,n){o=o||{};var h=Object.assign({},o.headers||{});h.Authorization='Bearer '+GT;var o2=Object.assign({},o,{headers:h});var r=await fetch(url,o2);
- if(r.status===401){GT=null;if(!n&&gNat()){await new Promise(function(res,rej){gNatAuth(false,res,rej);});return gf(url,o,1);}throw new Error('Sessiya tugadi, qayta kiring');}
- if(!r.ok)throw new Error('Google xatosi: '+r.status);return r;}
-async function gEmail(){var j=await (await gf('https://www.googleapis.com/oauth2/v3/userinfo')).json();try{if(j.name)lset('g-name',j.name);else localStorage.removeItem('g-name');}catch(e){}return j.email||'';}
-async function gFind(){var j=await (await gf('https://www.googleapis.com/drive/v3/files?spaces=appDataFolder&fields='+encodeURIComponent('files(id,modifiedTime)')+'&q='+encodeURIComponent("name='"+GFN+"'"))).json();return (j.files&&j.files[0])||null;}
-async function gGet(id){return (await gf('https://www.googleapis.com/drive/v3/files/'+id+'?alt=media')).json();}
-async function gPut(id,obj){var meta=id?{}:{name:GFN,parents:['appDataFolder']},b='tb'+Date.now(),
- body='--'+b+'\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n'+JSON.stringify(meta)+'\r\n--'+b+'\r\nContent-Type: application/json\r\n\r\n'+JSON.stringify(obj)+'\r\n--'+b+'--';
- return gf('https://www.googleapis.com/upload/drive/v3/files'+(id?'/'+id:'')+'?uploadType=multipart',{method:id?'PATCH':'POST',headers:{'Content-Type':'multipart/related; boundary='+b},body:body});}
-function gSkip(k){return /^g-/.test(k)||/^(tracker-(auth|noauth|bio|lkfail|lastbackup|v1|ring|snz)|sanalar-gz|perm-gate|perm-intro|pg-step)$/.test(k);}
-function gPack(){if(!S.u)S.u=Date.now();var ls={};try{var kk=lsSnap();for(var k in kk)if(!gSkip(k))ls[k]=kk[k];}catch(e){}return {app:'sanalar-va-vazifalar',v:3,u:S.u,data:S,ls:ls};}
-function gNorm(d){d.dates=d.dates||[];d.tasks=d.tasks||[];d.daily=d.daily||[];d.log=d.log||{};d.blocks=d.blocks||[];d.acts=d.acts||[];d.bdone=d.bdone||{};d.alarms=d.alarms||[];d.qs=d.qs||[];d.alset=d.alset||{mode:'math',lvl:2,need:3};d.lib=d.lib||[];d.cats=(d.cats&&d.cats.length)?d.cats:[{id:1,t:'Zikrlar'}];return d;}
-
-function gApply(rem,rl){window.__gQuiet=1;setTimeout(function(){window.__gQuiet=0;},0);try{saveNow();}catch(e){}
- if(rl)window.__noSave=1;
- S=gNorm(rem.data);migrate();S.u=rem.u||Date.now();
- if(rem.ls){Object.keys(rem.ls).forEach(function(k){if(!gSkip(k)){try{localStorage.setItem(k,rem.ls[k]);}catch(e){}}});}
- try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}lset('g-su',String(S.u));try{localStorage.removeItem('g-d');}catch(e){}
- if(rl&&rem.ls){setTimeout(function(){location.reload();},600);}else render();}
-async function gSync(){if(gBusy||!gOK())return;gBusy=true;gMsg='Sinxronlanmoqda…';renderG();
- try{var f=await gFind(),su=+lget('g-su')||0;
-  if(!f){await gPut(null,gPack());lset('g-su',String(S.u));try{localStorage.removeItem('g-d');}catch(e){}}
-  else{var rem=await gGet(f.id),ru=rem.u||0,lu=S.u||0;
-   var dirty=lget('g-d')==='1'||!su,rch=ru>su;
-   if(rch&&dirty&&ru!==lu&&lu>0){gBusy=false;gMsg='';renderG();gConflict(f.id,rem);return;}
-   if(rch&&ru!==lu){gApply(rem,1);}
-   else if(dirty){await gPut(f.id,gPack());lset('g-su',String(S.u));try{localStorage.removeItem('g-d');}catch(e){}}}
-  lset('g-last',String(Date.now()));gMsg='';}
- catch(e){gMsg='Xato: '+e.message;}
- gBusy=false;renderG();}
-function gConflict(id,rem){mdl('<h2>Ma’lumotlar farq qiladi</h2><div class="note">Telefondagi va Google’dagi nusxa ikkalasi ham o’zgargan. Qaysi biri saqlansin?</div><button class="mi" onclick="gKeepLocal(\''+id+'\')">Shu qurilmadagini saqlash (Google’ni almashtirish)</button><button class="mi" onclick="gKeepRemote()">Google’dagini olish (shu qurilmadagi almashadi)</button><button class="mi" onclick="mclose()">Hozircha qoldirish</button>');window.gRem=rem;}
-async function gKeepLocal(id){mclose();if(!gOK())return;S.u=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S));await gPut(id,gPack());lset('g-su',String(S.u));try{localStorage.removeItem('g-d');}catch(e){}lset('g-last',String(Date.now()));gMsg='';}catch(e){gMsg='Xato: '+e.message;}renderG();}
-function gKeepRemote(){mclose();gApply(window.gRem,1);lset('g-last',String(Date.now()));gMsg='';renderG();alert('Google’dagi nusxa yuklandi');}
-function gAuto(){if(gLinked())lset('g-d','1');if(!gLinked()||P.gsync===false)return;clearTimeout(gTimer);gTimer=setTimeout(function(){if(gBusy)return;if(gOK())gSync();else gToken('',gSync);},4000);}
-function gSignIn(){if(!gNat()&&!gcid()){alert('Google bilan kirish faqat Android ilovada ishlaydi');return;}gToken('select_account',async function(){try{var em=await gEmail();if(!em)throw new Error('Email aniqlanmadi');
- if(gLinked()&&lget('g-email')!==em){GT=null;gErr('Bu boshqa akkaunt. Avval hozirgisini uzing');return;}
- lset('g-email',em);gSync();}catch(e){gErr(e.message);}});}
-function gTopTap(){if(gLinked())gSyncNow();else gSignIn();}
-function gSyncNow(){gToken(gLinked()?'':'select_account',gSync);}
-function gPull(){ask('Shu qurilmadagi ma’lumot Google’dagi nusxa bilan almashtirilsinmi?','Almashtirish',function(){gToken('',async function(){try{var f=await gFind();if(!f){alert('Google’da zaxira topilmadi');return;}gApply(await gGet(f.id),1);lset('g-last',String(Date.now()));gMsg='';renderG();alert('Google’dan tiklandi');}catch(e){gErr(e.message);}});});}
-function gSignOut(){ask('Google akkaunt uzilsinmi? Ma’lumot Google’da qoladi, lekin sinxron to’xtaydi.','Uzish',function(){try{if(GT&&window.google&&google.accounts)google.accounts.oauth2.revoke(GT,function(){});}catch(e){}GT=null;['g-email','g-name','g-cname','g-su','g-last','g-d'].forEach(function(k){try{localStorage.removeItem(k);}catch(e){}});gMsg='';renderG();});}
-function gUnlink(){try{if(GT&&window.google&&google.accounts)google.accounts.oauth2.revoke(GT,function(){});}catch(e){}GT=null;['g-email','g-name','g-cname','g-su','g-last','g-d'].forEach(function(k){try{localStorage.removeItem(k);}catch(e){}});gMsg='';renderG();}
-function gNameSet(v){try{v=(v||'').trim();if(v)lset('g-cname',v);else localStorage.removeItem('g-cname');}catch(e){}renderG();}
-function gChange(){if(!gNat()&&!gcid()){alert('Google bilan kirish faqat Android ilovada ishlaydi');return;}
- var old=lget('g-email');GT=null;
- gToken('select_account',async function(){try{var em=await gEmail();if(!em)throw new Error('Email aniqlanmadi');
-  if(em!==old){['g-cname','g-su','g-last','g-d'].forEach(function(k){try{localStorage.removeItem(k);}catch(e){}});}
-  lset('g-email',em);try{closePg();}catch(e){}gSync();}catch(e){gErr(e.message);}});}
-function renderG(){var ln=gLinked();
- try{var gc=$('gCard'),gg=$('gTopGrp');if(gc){var can=!!(gNat()||gcid());gc.hidden=ln||!can;gg.hidden=!ln;}}catch(e){}
- try{if(ln){var em=lget('g-email')||'',nm=lget('g-cname')||lget('g-name')||'';if(!nm){nm=em.split('@')[0];nm=nm.charAt(0).toUpperCase()+nm.slice(1);}
-  var e1=$('gpN');if(e1)e1.textContent=nm;var ni=$('gpNi');if(ni&&document.activeElement!==ni)ni.value=nm;['gpE','gpE2'].forEach(function(k){var e=$(k);if(e)e.textContent=em;});}}catch(e){}}
-function gInit(){
- function go(){if(!gLinked()||P.gsync===false||gBusy)return;if(gOK())gSync();else gToken('',gSync);}
- setTimeout(go,2500);setInterval(go,300000);window.addEventListener('online',function(){setTimeout(go,1500);});
- document.addEventListener('visibilitychange',function(){if(!document.hidden)setTimeout(go,600);else if(gLinked()&&gOK()&&!gBusy&&lget('g-d')==='1')gSync();});}
-window.gFlush=function(){try{if(gLinked()&&P.gsync!==false&&!gBusy&&lget('g-d')==='1'&&gOK())gSync();}catch(e){}};
-function gToggleAuto(){P.gsync=(P.gsync===false);savePrefs();renderG();if(P.gsync!==false)gAuto();}
-/* Google orqali tiklash (parol unutilsa yoki yangi qurilma) */
 
 
 
@@ -1373,7 +1215,6 @@ Asl holatiga qaytarish|Restore default|Вернуть по умолчанию|Va
 Avto|Auto|Авто|Otomatik
 Avto ·|Auto ·|Авто ·|Otomatik ·
 Avto-sinxron|Auto-sync|Автосинхронизация|Otomatik eşitleme
-Avval Google Client ID kiriting|Enter the Google Client ID first|Сначала введите Google Client ID|Önce Google Client ID girin
 Avval faoliyat tanlang|Choose an activity first|Сначала выберите активность|Önce bir etkinlik seçin
 Aylanish|Rotation|Поворот|Döndürme
 Aynan tugaganda|Exactly at the end|Точно по окончании|Tam bittiğinde
@@ -1484,21 +1325,6 @@ Filtrni o’chirish|Remove filter|Убрать фильтр|Filtreyi kaldır
 Fon rasmi|Background image|Фоновое изображение|Arka plan resmi
 Fon rasmi qo’yildi|Background image set|Фоновое изображение установлено|Arka plan resmi ayarlandı
 Forma orqali kiritish|Enter via form|Ввод через форму|Form ile giriş
-Google Client ID|Google Client ID|Google Client ID|Google Client ID
-Google akkaunt (zaxira va sinxron)|Google account (backup & sync)|Аккаунт Google (резервная копия и синхронизация)|Google hesabı (yedek ve eşitleme)
-Google akkaunt uzilsinmi? Ma’lumot Google’da qoladi, lekin sinxron to’xtaydi.|Disconnect the Google account? Data stays in Google, but sync stops.|Отключить аккаунт Google? Данные останутся в Google, но синхронизация прекратится.|Google hesabı bağlantısı kesilsin mi? Veriler Google’da kalır ama eşitleme durur.
-Google bilan kirish|Sign in with Google|Войти через Google|Google ile giriş yap
-Google kirishi rad etildi|Google sign-in was denied|Вход через Google отклонён|Google girişi reddedildi
-Google kirishini boshlab bo’lmadi|Could not start Google sign-in|Не удалось начать вход через Google|Google girişi başlatılamadı
-Google orqali tiklash|Recover with Google|Восстановить через Google|Google ile kurtar
-Google tasdiqlandi|Google verified|Google подтвердил|Google doğruladı
-Google xatosi:|Google error:|Ошибка Google:|Google hatası:
-Google xizmatiga ulanib bo’lmadi. Internetni tekshiring|Could not reach Google. Check your internet|Не удалось подключиться к Google. Проверьте интернет|Google’a bağlanılamadı. İnternetinizi kontrol edin
-Google’da zaxira topilmadi|No backup found in Google|Резервная копия в Google не найдена|Google’da yedek bulunamadı
-Google’dagi nusxa yuklandi|The Google copy was loaded|Копия из Google загружена|Google’daki kopya yüklendi
-Google’dagini olish (shu qurilmadagi almashadi)|Use Google’s copy (replaces this device’s)|Взять копию из Google (заменит данные на этом устройстве)|Google’daki kopyayı al (bu cihazdakinin yerine geçer)
-Google’dan qayta yuklash|Reload from Google|Загрузить из Google заново|Google’dan yeniden yükle
-Google’dan tiklandi|Restored from Google|Восстановлено из Google|Google’dan geri yüklendi
 Gorizontal joylashuv|Horizontal layout|Горизонтальная раскладка|Yatay yerleşim
 Hali yo’q|None yet|Пока нет|Henüz yok
 Hamma belgilarni olib tashlash|Clear all checks|Снять все отметки|Tüm işaretleri kaldır
@@ -1702,8 +1528,6 @@ Shaffof fon|Transparent background|Прозрачный фон|Şeffaf arka plan
 Shavvol|Shawwal|Шавваль|Şevval
 Sha’bon|Sha’ban|Шаабан|Şaban
 Shu kuni|On that day|В этот день|O gün
-Shu qurilmadagi ma’lumot Google’dagi nusxa bilan almashtirilsinmi?|Replace this device’s data with the copy from Google?|Заменить данные на этом устройстве копией из Google?|Bu cihazdaki veriler Google’daki kopyayla değiştirilsin mi?
-Shu qurilmadagini saqlash (Google’ni almashtirish)|Keep this device’s copy (replace Google’s)|Оставить копию этого устройства (заменить копию в Google)|Bu cihazdakini koru (Google’dakinin yerine geçir)
 Shu telefonda|On this phone|На этом телефоне|Bu telefonda
 Shu ustun bo’yicha filtr|Filter by this column|Фильтр по этому столбцу|Bu sütuna göre filtrele
 Shu vaqtdan qorong’i|Dark from|Тёмная с|Koyu başlangıcı
@@ -1748,7 +1572,6 @@ Teglarni qidirish|Search tags|Поиск тегов|Etiket ara
 Tegni o’chirish|Delete tag|Удалить тег|Etiketi sil
 Tegni tahrirlash|Edit tag|Редактировать тег|Etiketi düzenle
 Telefon taqvimiga qo’shish|Add to phone calendar|Добавить в календарь телефона|Telefon takvimine ekle
-Telefondagi va Google’dagi nusxa ikkalasi ham o’zgargan. Qaysi biri saqlansin?|Both the phone’s copy and Google’s copy have changed. Which should be kept?|Изменились обе копии — на телефоне и в Google. Какую сохранить?|Hem telefondaki hem Google’daki kopya değişti. Hangisi saklansın?
 Time|Time|Время|Zaman
 Tozalash|Clear|Очистить|Temizle
 To’g’ri javob|Correct answer|Правильный ответ|Doğru cevap
@@ -2046,7 +1869,6 @@ Ilovadan chiqilsinmi?|Exit the app?|Выйти из приложения?|Uygula
 Chiqish uchun orqaga tugmasini yana bir marta bosing.|Press the back button once more to exit.|Нажмите «Назад» ещё раз, чтобы выйти.|Çıkmak için geri tuşuna bir kez daha basın.
 Ha, chiqish|Yes, exit|Да, выйти|Evet, çık
 Qulflash ekrani|Lock screen|Экран блокировки|Kilit ekranı
-Google akkaunt|Google account|Аккаунт Google|Google hesabı
 Orqaga|Back|Назад|Geri
 4. O’chirishdan oldin kutish muddati (1 daqiqadan 1 yilgacha)|4. Waiting period before turning off (1 minute to 1 year)|4. Срок ожидания перед отключением (от 1 минуты до 1 года)|4. Kapatmadan önce bekleme süresi (1 dakikadan 1 yıla)
 Muddat 1 daqiqadan 1 yilgacha bo’lsin|The period must be between 1 minute and 1 year|Срок — от 1 минуты до 1 года|Süre 1 dakika ile 1 yıl arasında olmalı
@@ -2073,16 +1895,12 @@ Barmoq izi bilan ochish|Unlock with fingerprint|Открытие по отпеч
 Barmoq izi|Fingerprint|Отпечаток пальца|Parmak izi
 Parolni kiriting|Enter the password|Введите пароль|Parolayı girin
 Davom etish uchun parolni yozing.|Type your password to continue.|Введите пароль, чтобы продолжить.|Devam etmek için parolayı yazın.
-Google akkaunt bilan kiring|Sign in with Google|Войдите через аккаунт Google|Google hesabıyla giriş yapın
-Ma’lumotlaringiz Google akkauntingizda saqlanadi. Yangi telefonda yoki parol unutilganda hammasini tiklab olasiz.|Your data is stored in your Google account. You can restore everything on a new phone or if you forget your password.|Ваши данные хранятся в аккаунте Google. На новом телефоне или при забытом пароле всё можно восстановить.|Verileriniz Google hesabınızda saklanır. Yeni telefonda veya parolayı unutursanız her şeyi geri yükleyebilirsiniz.
 Hozircha o’tkazib yuborish|Skip for now|Пропустить пока|Şimdilik atla
-Google bilan kirish|Sign in with Google|Войти через Google|Google ile giriş
 Kutilmoqda…|Please wait…|Ожидание…|Bekleniyor…
 Ma’lumotlar tiklanmoqda…|Restoring your data…|Данные восстанавливаются…|Veriler geri yükleniyor…
 Javob kelmadi. Qaytadan urinib ko’ring|No response. Please try again|Нет ответа. Попробуйте ещё раз|Yanıt gelmedi. Tekrar deneyin
 Xush kelibsiz!|Welcome!|Добро пожаловать!|Hoş geldiniz!
 Tizimga kirish|Sign in|Вход|Giriş yap
-Google akkauntingiz orqali tasdiqlanasiz. Ma’lumotlaringiz shu akkauntda saqlanadi va yangi telefonda tiklab olinadi.|You will be verified through your Google account. Your data is stored in it and restored on a new phone.|Вы подтвердитесь через аккаунт Google. Данные хранятся в нём и восстанавливаются на новом телефоне.|Google hesabınızla doğrulanırsınız. Verileriniz bu hesapta saklanır ve yeni telefonda geri yüklenir.
 TIBBIY TA’LIM EKOTIZIMI|MEDICAL LEARNING ECOSYSTEM|MEDICAL LEARNING ECOSYSTEM|MEDICAL LEARNING ECOSYSTEM
 Chuqur o‘rganing. Klinik fikrlang. Ishonch bilan olg‘a boring.|Learn deeply. Think clinically. Progress confidently.|Learn deeply. Think clinically. Progress confidently.|Learn deeply. Think clinically. Progress confidently.
 SIZNING O‘QUV MAKONINGIZ|YOUR LEARNING SPACE|YOUR LEARNING SPACE|YOUR LEARNING SPACE
@@ -2295,7 +2113,7 @@ function langDlg(){mdl('<div class="mh"><h2>Tilni tanlang</h2></div>'+LANGS.map(
 function setLang(L){if(L===P.lang){mclose();return;}tRestore();P.lang=L;savePrefs();tSetCal(L);document.documentElement.lang=L;mclose();render();paintNav();tTree(document.body);}
 function langInit(){if(!P.lang)P.lang='uz';tSetCal(P.lang);document.documentElement.lang=P.lang;tObserve();if(P.lang!=='uz')tTree(document.body);}
 
-applyTheme();langInit();paintNav();gInit();setInterval(tickClock,1000);
+applyTheme();langInit();paintNav();setInterval(tickClock,1000);
 if('serviceWorker' in navigator&&location.protocol.indexOf('http')===0){
  navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(function(reg){
   var chk=function(){try{reg.update();}catch(e){}};
@@ -2310,27 +2128,7 @@ if('serviceWorker' in navigator&&location.protocol.indexOf('http')===0){
  document.addEventListener('visibilitychange',function(){if(document.hidden&&pend){pend=0;location.reload();}});
 }
 
-/* Google-only first-run flow retained. */
-var GG={cb:null,busy:0,skip:0,tm:0};
-function ggNeeded(){return !gLinked()&&!GG.skip&&!!(gNat()||gcid());}
-function ggNote(m){var e=$('ggN');if(e)e.textContent=m||'';}
-function ggPaint(){var b=$('ggGo'),t=$('ggGoT');if(b)b.disabled=!!GG.busy;if(t)t.textContent=GG.busy?'Kutilmoqda…':'Google bilan kirish';}
-function ggShow(cb){GG.cb=cb||null;GG.busy=0;ggNote('');ggPaint();$('gGate').hidden=false;document.documentElement.classList.add('pgOn');}
-function ggDone(){clearTimeout(GG.tm);$('gGate').hidden=true;document.documentElement.classList.remove('pgOn');var cb=GG.cb;GG.cb=null;if(cb)cb();}
-window.ggFail=function(m){if($('gGate').hidden)return;clearTimeout(GG.tm);GG.busy=0;ggPaint();ggNote(m||'');};
-function ggGo(){if(GG.busy)return;GG.busy=1;ggNote('');ggPaint();
- clearTimeout(GG.tm);GG.tm=setTimeout(function(){if(GG.busy)ggFail('Javob kelmadi. Qaytadan urinib ko’ring');},120000);
- gToken('select_account',async function(){try{
-  var em=await gEmail();if(!em)throw new Error('Email aniqlanmadi');
-  lset('g-email',em);
-  var f=await gFind();
-  if(f){var rem=await gGet(f.id);ggNote('Ma’lumotlar tiklanmoqda…');gApply(rem,rem.ls?1:0);if(rem.ls)return;}
-  lset('g-last',String(Date.now()));clearTimeout(GG.tm);GG.busy=0;ggPaint();ggDone();
-  if(!f)setTimeout(function(){try{gSync();}catch(e){}},1500);
- }catch(e){try{localStorage.removeItem('g-email');}catch(x){}ggFail(e&&e.message?e.message:'Google bilan kirib bo’lmadi');}});}
-/* Birinchi kirish: faqat Google akkaunt (parol va ruxsatlar oynasi yo‘q) */
-if(ggNeeded())ggShow(unlock);else unlock();
-
+unlock();
 </script>
 
 
@@ -2357,7 +2155,6 @@ if(ggNeeded())ggShow(unlock);else unlock();
   try{
    if(vis('calO')){closeCal();return true;}
    if(vis('mdl')){mclose();return true;}
-   if(vis('gGate')){document.getElementById('gGate').hidden=true;document.documentElement.classList.remove('pgOn');return true;}
    if(typeof TAB!=='undefined'&&TAB!=='home'){showTab('home');return true;}
   }catch(e){}
   return false;
