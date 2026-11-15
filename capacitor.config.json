@@ -3,6 +3,6 @@
   "appName": "Ibn Sina Academy",
   "webDir": "www",
   "server": { "androidScheme": "https" },
-  "android": { "backgroundColor": "#fbf6ee" },
+  "android": { "backgroundColor": "#F7F9FC" },
   "plugins": { "CapacitorHttp": { "enabled": true } }
 }
