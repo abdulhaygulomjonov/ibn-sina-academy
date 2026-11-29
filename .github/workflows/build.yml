@@ -22,6 +22,16 @@ jobs:
         run: |
           mkdir www
           cp index.html manifest.webmanifest icon-192.png icon-512.png privacy.html www/
+      - name: AI Mentor manzilini qo'yish (repo Variable AI_URL)
+        env:
+          AI_URL: ${{ vars.AI_URL }}
+        run: |
+          if [ -n "$AI_URL" ]; then
+            sed -i "s#var AI_URL='';#var AI_URL='${AI_URL}';#" www/index.html
+            grep -o "var AI_URL='[^']*'" www/index.html
+          else
+            echo "OGOHLANTIRISH: AI_URL o'zgaruvchisi yo'q, AI Mentor ishlamaydi"
+          fi
       - run: npm install
       - run: npx cap add android
       - name: Ikonka
