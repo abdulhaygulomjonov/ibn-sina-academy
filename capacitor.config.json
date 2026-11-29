@@ -1,6 +1,6 @@
 {
   "appId": "uz.ibnsina.academy",
-  "appName": "Ibn Sina Academy",
+  "appName": "Ibn Sino Academy",
   "webDir": "www",
   "server": { "androidScheme": "https" },
   "android": { "backgroundColor": "#F7F9FC" },
