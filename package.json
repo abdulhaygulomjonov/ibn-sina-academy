@@ -1,10 +1,20 @@
 {
-  "name": "ibn-sina-academy",
+  "name": "ibn-sino-academy",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:private": "node scripts/build.mjs --private",
+    "build:android": "node scripts/build.mjs --android",
+    "test": "node --test tests/unit/*.test.mjs"
+  },
   "dependencies": {
-    "@capacitor/android": "^6.2.0",
-    "@capacitor/cli": "^6.2.0",
-    "@capacitor/core": "^6.2.0"
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/core": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
   }
 }

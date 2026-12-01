@@ -1,19 +1,40 @@
-# Ibn Sino Academy
+# Ibn Sino Akademiyasi
 
-## AI Mentor ulash (bir marta)
+Tibbiyot talabalari uchun ta'lim ilovasi: savollar banki, testlar, kartochkalar, AI Mentor.
+Android (Capacitor) va veb. Faqat ta'lim uchun — tibbiy maslahat emas.
 
-1. **Cloudflare Worker**: dash.cloudflare.com → Workers & Pages → Create → Worker →
-   nom bering (masalan `ibn-sino-ai`) → Deploy → Edit code → `cloudflare/worker.js`
-   ichidagini to'liq qo'ying → Deploy.
-2. **Kalit**: Worker → Settings → Variables and Secrets → Add → turi **Secret**,
-   nomi `DIFY_KEY`, qiymati Dify API kaliti (`app-...`). Deploy.
-3. **Manzil**: Worker manzilini nusxalang (`https://ibn-sino-ai.<siz>.workers.dev`).
-4. **GitHub**: repo → Settings → Secrets and variables → Actions → **Variables** →
-   New repository variable: nomi `AI_URL`, qiymati Worker manzili.
-5. Actions → "APK yigish" → Run workflow. Yangi APK'da AI ishlaydi.
+## Tuzilishi
+| Papka | Nima |
+|---|---|
+| `src/index.html` | Sahifa qobig'i; qismlar shu yerga ulanadi |
+| `src/core/` | Navigatsiya, tillar, boshlang'ich mavzu |
+| `src/styles/` | Umumiy ranglar va uslublar |
+| `src/features/` | Har bo'lim alohida: **onboarding** (kirish qismi), dashboard, quiz, practice, ai-mentor, settings, lectures |
+| `assets/` | Ikonkalar |
+| `design/` | Dizayn manbalari va do'kon rasmlari |
+| `public/` | Manifest, maxfiylik siyosati |
+| `tests/` | `unit/` (har push'da), `e2e/` (brauzer testi) |
+| `scripts/` | Yig'ish va Android tayyorlash |
+| `cloudflare/` | Server qismi |
+| `docs/` | Play Market va reja |
 
-Dify'da (ixtiyoriy, lekin tavsiya): Orchestrate → Variables → `app_context`
-(Paragraph) qo'shing va Instructions ichiga `{{app_context}}` yozing — shunda AI
-ilovadagi maqolalardan foydalanadi.
+## Ishlatish (Node 22+)
+```bash
+npm test         # tekshiruvlar (kutubxona o'rnatish shart emas)
+npm run build    # www/index.html yig'iladi
+```
+**`www/` ni qo'lda tahrirlamang** — faqat `src/` ni o'zgartiring.
 
-> Dify kalitini hech qachon `index.html` yoki repoga yozmang — faqat Cloudflare Secret'da.
+Yangi qism qo'shish: faylni yarating va `src/index.html` ichida `/* @include src/... */` bilan ulang.
+Fayllar hozircha oddiy skriptlar bo'lib, tartibi muhim (global funksiyalar orqali bog'langan).
+
+## GitHub Actions
+- **Tekshiruv** — har push va PR.
+- **APK (sinov uchun)** — telefonda sinash.
+- **Play Market AAB** — qo'lda ishga tushiriladi, imzolangan `.aab` beradi.
+
+Variables: `AI_URL` (bo'sh bo'lsa koddagi manzil ishlatiladi), `REPORT_URL`.
+Secrets va Play Market qadamlari: [docs/PLAY_STORE.md](docs/PLAY_STORE.md).
+
+## Litsenziya
+Barcha huquqlar himoyalangan — [LICENSE](LICENSE).

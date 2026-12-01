@@ -1,8 +1,8 @@
 {
   "appId": "uz.ibnsina.academy",
-  "appName": "Ibn Sino Academy",
+  "appName": "Ibn Sino Akademiyasi",
   "webDir": "www",
   "server": { "androidScheme": "https" },
-  "android": { "backgroundColor": "#F7F9FC" },
+  "android": { "backgroundColor": "#F8FAFC" },
   "plugins": { "CapacitorHttp": { "enabled": true } }
 }
