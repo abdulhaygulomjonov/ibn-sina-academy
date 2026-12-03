@@ -22,6 +22,7 @@ jobs:
         run: |
           mkdir www
           cp index.html manifest.webmanifest icon-192.png icon-512.png privacy.html www/
+          cp -r qollanma www/
       - name: AI Mentor manzilini qo'yish (repo Variable AI_URL)
         env:
           AI_URL: ${{ vars.AI_URL }}
