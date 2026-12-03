@@ -22,6 +22,8 @@ jobs:
         run: |
           mkdir www
           cp index.html manifest.webmanifest icon-192.png icon-512.png privacy.html www/
+          if [ ! -d qollanma ] && [ -f qollanma.zip ]; then unzip -q -o qollanma.zip; fi
+          if [ ! -f qollanma/hujayra-shikastlanishi.html ]; then echo "XATO: qollanma/hujayra-shikastlanishi.html topilmadi"; exit 1; fi
           cp -r qollanma www/
       - name: AI Mentor manzilini qo'yish (repo Variable AI_URL)
         env:
