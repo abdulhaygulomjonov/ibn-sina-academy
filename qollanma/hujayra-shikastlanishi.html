@@ -380,4 +380,26 @@ const Q=[["Boshqa ildiz hujayralar qayta dasturlanib, bir epiteliy boshqasi bila
 const qs=document.getElementById("qs");
 Q.forEach((q,i)=>{const d=document.createElement("div");d.className="q";d.innerHTML=`<b>${i+1}. ${q[0]}</b>`;q[1].forEach((o,j)=>{const b=document.createElement("button");b.textContent=o;b.onclick=()=>{d.querySelectorAll("button").forEach((x,k)=>{x.disabled=1;if(k==q[2])x.classList.add("ok")});if(j!=q[2])b.classList.add("no");d.querySelector(".ex").classList.add("s")};d.appendChild(b)});d.insertAdjacentHTML("beforeend",`<div class="ex"><b>Izoh:</b> ${q[3]}</div>`);qs.appendChild(d)});
 </script><script>document.getElementById('bkb').addEventListener('click',function(){try{sessionStorage.setItem('ret','pat')}catch(e){}if(history.length>1)history.back();else location.href='../index.html'});</script>
+<script id="dskzoom">(function(){
+var D=document.documentElement,W=1024,MAX=4,z=1,s0=1,on=false;
+function init(){
+ D.style.zoom='';
+ var cw=D.clientWidth||window.innerWidth;
+ if(cw>=W-8||cw<200)return; /* brauzer width=1024 ni o'zi bajargan */
+ s0=cw/W;z=s0;on=true;D.style.zoom=z;
+ D.style.touchAction='pan-y';document.body.style.touchAction='pan-y';
+ var d0=0,z0=1,top0=0;
+ function dist(e){var a=e.touches[0],b=e.touches[1];return Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)}
+ document.addEventListener('touchstart',function(e){if(e.touches.length===2){d0=dist(e);z0=z}},{passive:true});
+ document.addEventListener('touchmove',function(e){
+  if(e.touches.length!==2||!d0)return;e.preventDefault();
+  var nz=Math.min(s0*MAX,Math.max(s0,z0*dist(e)/d0));
+  if(Math.abs(nz-z)<0.002)return;
+  var r=window.scrollY/z;z=nz;D.style.zoom=z;window.scrollTo(0,r*z);
+ },{passive:false});
+ document.addEventListener('touchend',function(e){if(e.touches.length<2)d0=0});
+ document.addEventListener('dblclick',function(){z=(z>s0*1.05)?s0:Math.min(s0*2,s0*MAX);D.style.zoom=z});
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();</script>
 </body></html>
