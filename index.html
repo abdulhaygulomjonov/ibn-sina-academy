@@ -189,7 +189,6 @@ main:has(article[data-guide]:not([hidden])){padding:0}
 .pbar{display:flex;align-items:center;gap:10px;padding:8px 12px;background:var(--card);border-bottom:1px solid var(--line)}
 .pbar button{background:var(--beige);border:0;border-radius:10px;padding:7px 12px;font-weight:600;color:var(--ink);white-space:nowrap}
 .pbar b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ink)}
-#patF{display:block;width:100%;height:calc(100dvh - 120px);border:0;background:var(--bg)}
 </style>
 </head>
 <body>
@@ -203,7 +202,7 @@ main:has(article[data-guide]:not([hidden])){padding:0}
 <article data-t="BKP" data-g="bkp" hidden></article>
 <article data-t="Patologiya" data-g="pat" hidden><h2>Patologiya</h2>
 <button type="button" class="pcard" onclick="patOpen()"><span class="pct">Hujayra shikastlanishi</span><span class="pcs">Cell injury · sabab, mexanizm, oqibat, moslashuv · sxemalar, simulyator va testlar</span></button></article>
-<article data-t="Hujayra shikastlanishi" data-g="pat" data-guide hidden><div class="pbar"><button type="button" onclick="show('pat',0)">← Patologiya</button><b>Hujayra shikastlanishi</b></div><iframe id="patF" title="Hujayra shikastlanishi" data-src="qollanma/hujayra-shikastlanishi.html"></iframe></article>
+
 </main>
 
 <script>
@@ -524,12 +523,9 @@ $('srL').addEventListener('click',function(e){var q=e.target.closest('[data-q]')
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&window.__sr&&$('qz').hidden&&!window.__st&&$('aiM').hidden)srClose()});
 })();</script>
 <script id="pat-js">(function(){
-var f=document.getElementById('patF');
-function fit(){if(!f||f.closest('article').hidden)return;var t=f.getBoundingClientRect().top;f.style.height=Math.max(300,innerHeight-Math.max(0,t))+'px'}
-window.patOpen=function(){if(!f.getAttribute('src'))f.setAttribute('src',f.dataset.src);show('pat',1);setTimeout(fit,0)};
-function sync(){try{var d=f.contentDocument&&f.contentDocument.documentElement;if(d)d.setAttribute('data-theme',document.documentElement.getAttribute('data-theme'))}catch(e){}}
-new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});f.addEventListener('load',sync);
-addEventListener('resize',fit);
+window.patOpen=function(){try{sessionStorage.setItem('ret','pat')}catch(e){}location.href='qollanma/hujayra-shikastlanishi.html'};
+function back(){try{if(sessionStorage.getItem('ret')==='pat'){sessionStorage.removeItem('ret');show('pat',0)}}catch(e){}}
+setTimeout(back,0);addEventListener('pageshow',function(e){if(e.persisted)back()});
 })();</script>
 </body>
 </html>
