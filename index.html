@@ -198,7 +198,8 @@ main:has(article[data-guide]:not([hidden])){padding:0}
 
 <main>
 <article data-t="Bosh sahifa" data-g="home"></article>
-<article data-t="IKP" data-g="ikp" hidden></article>
+<article data-t="IKP" data-g="ikp" hidden><h2>IKP</h2>
+<button type="button" class="pcard" onclick="revOpen()"><span class="pct">Revmatizm va yurak nuqsonlari</span><span class="pcs">O‘tkir revmatik isitma · kardit · mitral stenoz · mitral yetishmovchilik</span></button></article>
 <article data-t="BKP" data-g="bkp" hidden></article>
 <article data-t="Patologiya" data-g="pat" hidden><h2>Patologiya</h2>
 <button type="button" class="pcard" onclick="patOpen()"><span class="pct">Hujayra shikastlanishi</span><span class="pcs">Cell injury · sabab, mexanizm, oqibat, moslashuv · sxemalar, simulyator va testlar</span></button></article>
@@ -524,7 +525,8 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&window.__sr
 })();</script>
 <script id="pat-js">(function(){
 window.patOpen=function(){try{sessionStorage.setItem('ret','pat')}catch(e){}location.href='qollanma/hujayra-shikastlanishi.html'};
-function back(){try{if(sessionStorage.getItem('ret')==='pat'){sessionStorage.removeItem('ret');show('pat',0)}}catch(e){}}
+window.revOpen=function(){try{sessionStorage.setItem('ret','ikp')}catch(e){}location.href='qollanma/revmatizm.html'};
+function back(){try{var r=sessionStorage.getItem('ret');if(r==='pat'||r==='ikp'){sessionStorage.removeItem('ret');show(r,0)}}catch(e){}}
 setTimeout(back,0);addEventListener('pageshow',function(e){if(e.persisted)back()});
 })();</script>
 </body>
