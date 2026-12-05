@@ -183,7 +183,7 @@ aside button.ni{display:flex;align-items:center;gap:12px}aside button.ni svg{fle
 </style>
 <style id="patCss">
 .pcard{display:grid;gap:4px;width:100%;text-align:left;background:var(--card);border:1.5px solid var(--line2);border-left:5px solid var(--orange);border-radius:16px;padding:14px 16px;color:var(--ink)}
-.pcard:hover{filter:brightness(.98)}.pct{font:700 1.15rem Figtree,system-ui,sans-serif;color:var(--atx)}.pcs{font-size:.9rem;color:var(--soft);line-height:1.4}
+.pcard:hover{filter:brightness(.98)}.pcard+.pcard{margin-top:10px}.pct{font:700 1.05rem/1.35 Figtree,system-ui,sans-serif;color:var(--atx);overflow-wrap:anywhere}.pcs{font-size:.9rem;color:var(--soft);line-height:1.4}
 article[data-guide]{max-width:none;margin:0}
 main:has(article[data-guide]:not([hidden])){padding:0}
 .pbar{display:flex;align-items:center;gap:10px;padding:8px 12px;background:var(--card);border-bottom:1px solid var(--line)}
@@ -199,7 +199,8 @@ main:has(article[data-guide]:not([hidden])){padding:0}
 <main>
 <article data-t="Bosh sahifa" data-g="home"></article>
 <article data-t="IKP" data-g="ikp" hidden><h2>IKP</h2>
-<button type="button" class="pcard" onclick="revOpen()"><span class="pct">Revmatizm va yurak nuqsonlari</span><span class="pcs">O‘tkir revmatik isitma · kardit · mitral stenoz · mitral yetishmovchilik</span></button></article>
+<button type="button" class="pcard" onclick="ausOpen()"><span class="pct">12-mavzu: Yurakni eshitish (auskultatsiya). Auskultatsiya qoidalari. Yurak tonlarini eshitish normada. Tonlarni eshitish tartibi va nuqtalari. Yurakning patologiyasida tonlarni o‘zgarishi (kuchayishi, susayishi). Tonlarni parchalanishi va ikkiga bo‘linishi. Diagnostik axamiyati. Yurak qon tomir kasalliklarida qo‘shimcha tonlar. Yurak shovqinlari, hosil bo‘lish mexanizmi, xarakterstikasi (patologiyada).</span></button>
+<button type="button" class="pcard" onclick="revOpen()"><span class="pct">13-mavzu: Revmatizm va birlamchi revmokardit simptomatologiyasi va dastlabki diagnostikasi. Yurak mitral nuqsonlari simptomatologiyasi. (mitral qopqoq yetishmovchiligi va mitral stenoz).</span></button></article>
 <article data-t="BKP" data-g="bkp" hidden></article>
 <article data-t="Patologiya" data-g="pat" hidden><h2>Patologiya</h2>
 <button type="button" class="pcard" onclick="patOpen()"><span class="pct">Hujayra shikastlanishi</span><span class="pcs">Cell injury · sabab, mexanizm, oqibat, moslashuv · sxemalar, simulyator va testlar</span></button></article>
@@ -525,6 +526,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&window.__sr
 })();</script>
 <script id="pat-js">(function(){
 window.patOpen=function(){try{sessionStorage.setItem('ret','pat')}catch(e){}location.href='qollanma/hujayra-shikastlanishi.html'};
+window.ausOpen=function(){try{sessionStorage.setItem('ret','ikp')}catch(e){}location.href='qollanma/yurak-auskultatsiyasi.html'};
 window.revOpen=function(){try{sessionStorage.setItem('ret','ikp')}catch(e){}location.href='qollanma/revmatizm.html'};
 function back(){try{var r=sessionStorage.getItem('ret');if(r==='pat'||r==='ikp'){sessionStorage.removeItem('ret');show(r,0)}}catch(e){}}
 setTimeout(back,0);addEventListener('pageshow',function(e){if(e.persisted)back()});
